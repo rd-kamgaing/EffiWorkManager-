@@ -73,7 +73,7 @@ customerworkmanagement-master/
 
 ## 👤 My Contribution
 
-This was a group project developed during my studies in Applied Informatics at Hochschule Mainz. As the team's main developer, I contributed across most of the application's modules and designed the **automatic database schema setup**: on first run, the application checks whether each required table exists (`SHOW TABLES LIKE ...`) and creates it automatically if missing — removing the need to manually import a SQL dump before deployment.
+This was a group project developed as part of my university studies in Applied Computer Science. As the team's main developer, I contributed across most of the application's modules and designed the **automatic database schema setup**: on first run, the application checks whether each required table exists (`SHOW TABLES LIKE ...`) and creates it automatically if missing — removing the need to manually import a SQL dump before deployment.
 
 ## 📌 Notes
 
